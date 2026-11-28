@@ -13,4 +13,4 @@ app.get('/api/load', (req,res)=>{
   if(fs.existsSync('db.json')) res.json(JSON.parse(fs.readFileSync('db.json')));
   else res.json({});
 });
-app.listen(process.env.PORT || 3000, () => console.log('NAFEES SERVER RUNNING'))
+app.get('/', (req,res)=> res.sendFile(__dirname + '/Index.html'));app.listen(process.env.PORT || 3000, () => console.log('NAFEES SERVER RUNNING'))
